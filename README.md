@@ -13,7 +13,6 @@ The project began as a Master's thesis in AI/ML and was extended into a multi-us
 
 ## Application screenshots
 
-Add your screenshots to `docs/img/` using the filenames below. Until you add them, GitHub will show broken image placeholders for these entries; you can remove any image line for a screenshot you do not want to publish.
 
 ![AgroVisionDZ Map Explorer](docs/img/map-explorer.png)
 
